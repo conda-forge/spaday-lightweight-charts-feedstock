@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.3.1"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-lightweight-charts/spaday_lightweight_charts-${{ version }}.tar.gz
-  sha256: 7040af4c431d77f934198bab64410dae5be73dc4320e6cb3ddc72a2506c15212
+  sha256: db3b136fc72f4ca7e632b54f9c602677f731e66d841df1957ed9175ff942eeb2
 
 build:
   number: 0
